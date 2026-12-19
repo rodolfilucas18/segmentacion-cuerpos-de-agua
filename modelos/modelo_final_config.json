@@ -1,0 +1,6 @@
+{
+  "modelo": "U-Net + Dice",
+  "umbral": 0.35,
+  "size": 128,
+  "iou_test": 0.6785
+}

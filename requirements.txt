@@ -1,0 +1,11 @@
+# Librerías necesarias para el proyecto (probado con Python 3.12)
+tensorflow==2.22.0
+keras==3.16.0
+numpy
+opencv-python
+matplotlib
+scikit-learn
+tqdm
+gdown
+ipykernel
+gradio
