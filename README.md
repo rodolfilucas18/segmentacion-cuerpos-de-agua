@@ -86,7 +86,7 @@ pip install -r requirements.txt
 
 ### Conseguir el modelo entrenado
 
-El modelo pesa unos **360 MB** y GitHub no permite subir archivos de más de 100 MB, así que no está dentro del repositorio. Hay dos opciones:
+El modelo pesa unos **120 MB** y GitHub no permite subir archivos de más de 100 MB, así que no está dentro del repositorio. Hay dos opciones:
 
 **Opción A: descargarlo (rápido)**
 1. Entrá a la sección [**Releases**](https://github.com/rodolfilucas18/segmentacion-cuerpos-de-agua/releases) de este repositorio.

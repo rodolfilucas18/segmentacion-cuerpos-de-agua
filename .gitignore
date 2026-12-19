@@ -7,7 +7,7 @@ data/
 archive.zip
 *.zip
 
-# Modelos entrenados: pesan ~360 MB cada uno y GitHub no acepta archivos de más de 100 MB.
+# Modelos entrenados: pesan entre 120 y 360 MB cada uno y GitHub no acepta archivos de más de 100 MB.
 # El modelo final se comparte como descarga en "Releases" (ver README).
 # Los .json de modelos/ (umbral, historial de entrenamiento) sí se suben porque son chiquitos.
 *.keras
