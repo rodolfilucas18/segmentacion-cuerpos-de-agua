@@ -24,3 +24,7 @@ flagged/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Copias para publicar la app en Hugging Face (se suben allá, no a GitHub)
+huggingface_space/
+huggingface_web/

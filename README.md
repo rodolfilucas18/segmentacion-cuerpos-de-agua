@@ -2,6 +2,8 @@
 
 Modelo de *deep learning* que **reconoce y delimita cuerpos de agua** (lagos, embalses, ríos) en imágenes satelitales, más una **app web** donde subís una imagen y te marca el agua en azul y te dice qué porcentaje de la imagen es agua.
 
+### 👉 [**Probá la app online acá**](https://huggingface.co/spaces/rodolfilucas18/detector-cuerpos-de-agua) (no hace falta instalar nada)
+
 Proyecto final del curso Geodojo. Construido con **TensorFlow/Keras** (red U-Net), **scikit-learn** (Random Forest como comparación) y **Gradio** (interfaz web).
 
 <p align="center">
@@ -100,6 +102,8 @@ El modelo pesa unos **120 MB** y GitHub no permite subir archivos de más de 100
    En CPU tarda varias horas (ideal para dejarlo corriendo de noche).
 
 ## 🖥️ Cómo usar la app
+
+> También podés probarla sin instalar nada en [Hugging Face Spaces](https://huggingface.co/spaces/rodolfilucas18/detector-cuerpos-de-agua).
 
 ```bash
 python app.py
